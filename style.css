@@ -1,0 +1,91 @@
+/* Fundo com gradiente */
+body {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container central */
+.container {
+    background: white;
+    width: 90%;
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 25px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* Título chamativo */
+h1 {
+    font-size: 28px;
+    color: #ff3e6c;
+    margin-bottom: 10px;
+}
+
+/* Texto explicativo */
+p {
+    font-size: 17px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Imagem do serviço */
+img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+/* Botões grandes */
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 16px;
+    color: white;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* Cores dos botões */
+.whatsapp {
+    background-color: #25D366;
+}
+
+.grupo {
+    background-color: #128C7E;
+}
+
+/* Rodapé */
+.rodape {
+    font-size: 14px;
+    color: #666;
+    margin-top: 20px;
+}
+
+/* Responsivo celular */
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 24px;
+    }
+    p {
+        font-size: 15px;
+    }
+    .btn {
+        font-size: 16px;
+        padding: 14px;
+    }
+}
